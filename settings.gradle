@@ -1,5 +1,6 @@
 pluginManagement {
     repositories {
+        maven { url = uri("https://maven-central-eu.storage-download.googleapis.com/maven2/") }
         gradlePluginPortal()
         maven {
             name = "NeoForge"
@@ -23,7 +24,12 @@ pluginManagement {
 
 }
 
-
+dependencyResolutionManagement {
+    repositories {
+        maven { url = uri("https://maven-central-eu.storage-download.googleapis.com/maven2/") }
+        mavenCentral()
+    }
+}
 
 
 include("common", "neo", "fabric")
